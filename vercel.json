@@ -2,6 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/integracion-crm-tokko", "destination": "/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*).(css|js|png|jpg|jpeg|svg|webp|woff2)",

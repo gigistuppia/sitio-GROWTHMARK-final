@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sitio-arterix-final.vercel.app/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://sitio-arterix-final.vercel.app/img/og-image.png</image:loc>
       <image:title>ARTERIX: agencia de sitios web y soluciones digitales en Escobar</image:title>
@@ -10,10 +10,6 @@
   </url>
   <url>
     <loc>https://sitio-arterix-final.vercel.app/diseno-web-escobar</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://sitio-arterix-final.vercel.app/integracion-crm-tokko</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>

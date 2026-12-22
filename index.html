@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#06080F" />
+  <meta name="theme-color" content="#000000" />
 
   <!-- SEO -->
   <title>ARTERIX | Agencia de diseño web en Escobar y zona norte</title>
-  <meta name="description" content="ARTERIX es una agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, integración CRM y automatización. Escribinos." />
+  <meta name="description" content="ARTERIX es una agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, dominio, hosting y automatización. Escribinos." />
   <meta name="author" content="ARTERIX" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://sitio-arterix-final.vercel.app/" />
@@ -26,7 +26,7 @@
   <meta property="og:locale" content="es_AR" />
   <meta property="og:site_name" content="ARTERIX" />
   <meta property="og:title" content="ARTERIX | Agencia de diseño web en Escobar y zona norte" />
-  <meta property="og:description" content="Agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, integración CRM y automatización." />
+  <meta property="og:description" content="Agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, dominio, hosting y automatización." />
   <meta property="og:url" content="https://sitio-arterix-final.vercel.app/" />
   <meta property="og:image" content="https://sitio-arterix-final.vercel.app/img/og-image.png" />
   <meta property="og:image:type" content="image/png" />
@@ -37,7 +37,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ARTERIX | Agencia de diseño web en Escobar y zona norte" />
-  <meta name="twitter:description" content="Agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, integración CRM y automatización." />
+  <meta name="twitter:description" content="Agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, dominio, hosting y automatización." />
   <meta name="twitter:image" content="https://sitio-arterix-final.vercel.app/img/og-image.png" />
   <meta name="twitter:image:alt" content="ARTERIX: agencia de sitios web y soluciones digitales en Escobar, zona norte de Buenos Aires" />
 
@@ -48,20 +48,14 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css?v=10" />
-  <link rel="stylesheet" href="css/sales.css?v=8" />
+  <link rel="stylesheet" href="css/styles.css?v=11" />
+  <link rel="stylesheet" href="css/sales.css?v=9" />
+  <link rel="stylesheet" href="css/hero.css?v=1" />
   <noscript><style>#loading-screen{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-
-<!-- Aurora background -->
-<div id="aurora" aria-hidden="true">
-  <div class="ab ab1"></div>
-  <div class="ab ab2"></div>
-  <div class="ab ab3"></div>
-</div>
 
 <!-- LOADING SCREEN -->
 <div id="loading-screen" role="status" aria-label="Cargando">
@@ -74,33 +68,40 @@
   <div class="loading-pct">0%</div>
 </div>
 
-<!-- ============================================
-     NAVBAR  (igual al sitio de referencia)
-     ============================================ -->
+<div class="notice">
+  <span>Dominio y hosting incluidos en tu sitio.</span>
+  <a class="notice-badge" href="https://wa.me/541134583302?text=Hola%2C%20quiero%20un%20presupuesto%20para%20mi%20sitio%20web" target="_blank" rel="noopener">Pedí presupuesto</a>
+</div>
+
 <header id="navbar" role="banner">
+  <div class="nav-shell">
+    <a href="#hero" class="nav-logo" aria-label="ARTERIX, ir al inicio">
+      <img src="img/arterix-wordmark-white.png" alt="ARTERIX, agencia de sitios web y soluciones digitales en Escobar" width="831" height="300" class="logo-img" />
+    </a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#about">Nosotros</a>
+      <a href="#incluye">Servicios</a>
+      <a href="#process">Proceso</a>
+      <a href="diseno-web-escobar">Diseño web</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <div class="nav-tools">
+      <a class="nav-icon" href="https://www.instagram.com/ar.terix/" target="_blank" rel="noopener" aria-label="Instagram de ARTERIX"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <a class="nav-cta" href="https://wa.me/541134583302" target="_blank" rel="noopener">Contactar</a>
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
   <div id="scroll-progress" aria-hidden="true"></div>
-  <a href="#hero" class="nav-logo" aria-label="ARTERIX, ir al inicio">
-    <img src="img/arterix-wordmark-white.png" alt="ARTERIX, agencia de sitios web y soluciones digitales en Escobar" width="831" height="300" class="logo-img" />
-  </a>
-  <nav class="nav-links" aria-label="Navegación principal">
-    <a href="#about">Nosotros</a>
-    <a href="#incluye">Servicios</a>
-    <a href="diseno-web-escobar">Diseño web</a>
-    <a href="integracion-crm-tokko">CRM Tokko</a>
-    <a href="#faq">Preguntas</a>
-  </nav>
-  <a href="https://wa.me/541134583302" target="_blank" rel="noopener" class="nav-cta">Contactar</a>
-  <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
-    <span></span><span></span><span></span>
-  </button>
 </header>
 
 <!-- Mobile Menu -->
 <nav id="mobile-menu" aria-label="Menú móvil">
   <a href="#about">Nosotros</a>
   <a href="#incluye">Servicios</a>
+  <a href="#process">Proceso</a>
   <a href="diseno-web-escobar">Diseño web</a>
-  <a href="integracion-crm-tokko">CRM Tokko</a>
   <a href="#faq">Preguntas</a>
   <a href="https://wa.me/541134583302" target="_blank" rel="noopener" class="mobile-cta">Contactar</a>
 </nav>
@@ -110,46 +111,28 @@
      HERO
      ============================================ -->
 <section id="hero" aria-label="ARTERIX, agencia de sitios web y soluciones digitales en Escobar">
-  <div class="hero-bg" aria-hidden="true">
-    <div class="hero-spot"></div>
-    <div class="hero-grid"></div>
-    <div class="stars-field"></div>
-    <div class="stars-field stars-field--2"></div>
-    <div class="stars-field stars-field--3"></div>
-    <span class="hero-orb hero-orb--1"></span>
-    <span class="hero-orb hero-orb--2"></span>
-  </div>
-
   <div class="hero-content">
-    <h1 class="hero-eyebrow">ARTERIX · Agencia de sitios web en Escobar y zona norte</h1>
-    <p class="hero-headline">
-      <span class="hl-line hl-1">Tu web puede</span>
-      <span class="hl-move">
-        <span class="word"><span>vender</span></span>
-        <span class="word"><span>más.</span></span>
-      </span>
+    <h1 class="hero-pill rise" style="--d:.4s"><a href="diseno-web-escobar"><span class="hero-dot" aria-hidden="true"></span>Agencia de sitios web en Escobar y zona norte<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></h1>
+    <p class="hero-headline" data-split>
+      <span class="hl-line">Tu web puede</span>
+      <span class="hl-line">vender más.</span>
     </p>
-    <p class="hero-sub">
-      Agencia de soluciones digitales. Construimos tu web, integramos tu CRM y automatizamos procesos para escalar tu negocio.
-    </p>
-    <div class="hero-ctas">
-      <a href="#incluye" class="btn-primary"><span>Ver servicios de diseño web</span></a>
-      <a href="https://wa.me/541134583302" target="_blank" rel="noopener" class="btn-outline">Contactar →</a>
+    <p class="hero-sub rise" style="--d:1s">Diseñamos tu sitio a medida y lo dejamos online, con dominio, hosting y WhatsApp. Vos te ocupás de tu negocio.</p>
+    <div class="hero-ctas rise" style="--d:1.12s">
+      <a href="https://wa.me/541134583302" target="_blank" rel="noopener" class="btn-spark"><span>Contactanos</span><span class="btn-tag">WhatsApp</span></a>
+      <a href="#incluye" class="btn-quiet">Ver qué incluye</a>
     </div>
+    <p class="hero-note rise" style="--d:1.24s">Trabajamos en Escobar, zona norte y todo AMBA.</p>
+  </div>
+  <div class="hero-stats-wrap rise" style="--d:1.3s">
+    <dl class="hero-stats">
+      <div class="hero-stat" style="--n:0"><dt>a medida, sin plantillas</dt><dd><span data-count="100">100</span><span class="unit">%</span></dd></div>
+      <div class="hero-stat" style="--n:1"><dt>del diagnóstico al lanzamiento</dt><dd><span data-count="4">4</span><span class="unit">pasos</span></dd></div>
+      <div class="hero-stat" style="--n:2"><dt>dominio y hosting incluidos</dt><dd><span data-count="2">2</span><span class="unit">en 1</span></dd></div>
+      <div class="hero-stat" style="--n:3"><dt>nos ocupamos de lo técnico</dt><dd><span>0</span><span class="unit">código</span></dd></div>
+    </dl>
   </div>
 </section>
-
-<!-- ============================================
-     FICHA — datos del estudio (los mismos que ya figuran en el sitio)
-     ============================================ -->
-<div class="facts-bar">
-  <dl class="facts reveal" aria-label="ARTERIX en datos">
-    <div class="fact"><dt>Base</dt><dd>Escobar (El Naudir), Buenos Aires</dd></div>
-    <div class="fact"><dt>Zona de trabajo</dt><dd>Escobar, zona norte y AMBA</dd></div>
-    <div class="fact"><dt>Servicios</dt><dd>Diseño web, CRM Tokko y automatización</dd></div>
-    <div class="fact"><dt>Entrega</dt><dd>Dominio y hosting incluidos, listo para publicar</dd></div>
-  </dl>
-</div>
 
 <!-- ============================================
      NOSOTROS / IDENTIDAD
@@ -165,7 +148,7 @@
         Somos una <strong>agencia de sitios web y soluciones digitales</strong>. Combinamos diseño, estrategia y tecnología para crear sitios que <strong>representan tu negocio</strong> y trabajan para atraerte más clientes.
       </p>
       <p class="about-body reveal reveal-delay-2">
-        ARTERIX es una <strong>agencia web con base en Escobar (El Naudir), Buenos Aires</strong>. Hacemos <a href="diseno-web-escobar"><strong>diseño de sitios web a medida</strong></a> e <a href="integracion-crm-tokko"><strong>integración y personalización de CRM, con foco en Tokko</strong></a>, para negocios de Escobar y de la zona norte del Gran Buenos Aires.
+        ARTERIX es una <strong>agencia web con base en Escobar (El Naudir), Buenos Aires</strong>. Hacemos <a href="diseno-web-escobar"><strong>diseño de sitios web a medida</strong></a> y <strong>automatización de procesos</strong> para negocios de Escobar y de la zona norte del Gran Buenos Aires.
       </p>
       <p class="about-body reveal reveal-delay-3">
         Nos encargamos de todo: diseño a medida, dominio y hosting, listos para publicar. Vos te enfocás en tu negocio; nosotros lo ponemos <strong>online y con carácter</strong>.
@@ -222,10 +205,8 @@
      QUÉ INCLUYE
      ============================================ -->
 <section id="incluye" aria-labelledby="incluye-title">
-  <div class="svc-float sf1" aria-hidden="true"></div>
-  <div class="svc-float sf2" aria-hidden="true"></div>
   <div class="include-header reveal">
-    <span class="section-label">Soluciones digitales: diseño web, CRM y automatización</span>
+    <span class="section-label">Soluciones digitales: diseño web y automatización</span>
     <h2 class="section-title" id="incluye-title">Todo lo que tu web<br /><em>necesita, adentro.</em></h2>
   </div>
   <div class="bento">
@@ -262,7 +243,6 @@
   </div>
   <div class="link-row reveal">
     <a href="diseno-web-escobar" class="btn-outline">Diseño de sitios web en Escobar →</a>
-    <a href="integracion-crm-tokko" class="btn-outline">Integración CRM Tokko →</a>
   </div>
 </section>
 
@@ -362,56 +342,22 @@
 </section>
 
 <!-- ============================================
-     CRM TOKKO
-     ============================================ -->
-<section id="crm" aria-labelledby="crm-title">
-  <div class="include-header reveal">
-    <span class="section-label">Integración CRM Tokko y automatización</span>
-    <h2 class="section-title" id="crm-title">Ordená tu negocio.<br /><em>Automatizá lo repetitivo.</em></h2>
-    <p class="crm-sub reveal reveal-delay-1">Te ayudamos a implementar y personalizar <strong>Tokko CRM</strong> para que gestiones clientes, propiedades y operaciones desde un solo lugar, sin perder tiempo en tareas manuales.</p>
-  </div>
-  <div class="why-grid">
-    <div class="why-col why-col--problem reveal">
-      <span class="why-tag">Sin CRM</span>
-      <h3>Lo que pasa hoy</h3>
-      <ul class="why-list">
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Contactos en WhatsApp, planillas y papeles sueltos.</span></li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Seguimientos que se pierden y oportunidades que se escapan.</span></li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Horas perdidas cargando datos a mano y enviando mensajes uno por uno.</span></li>
-      </ul>
-    </div>
-    <div class="why-col why-col--solution reveal reveal-delay-1">
-      <span class="why-tag">Con Tokko + ARTERIX</span>
-      <h3>Lo que vas a lograr</h3>
-      <ul class="why-list">
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Todos tus clientes y propiedades en un sistema ordenado y accesible.</span></li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Seguimiento automático de consultas: nada se pierde, todo tiene respuesta.</span></li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Automatizaciones personalizadas que trabajan mientras vos cerrás negocios.</span></li>
-      </ul>
-    </div>
-  </div>
-  <div class="crm-cta-wrap reveal reveal-delay-2">
-    <a href="integracion-crm-tokko" class="btn-primary"><span>Ver integración CRM Tokko</span></a>
-  </div>
-</section>
-
-<!-- ============================================
      FAQ
      ============================================ -->
 <section id="faq" aria-labelledby="faq-title">
   <div class="faq-wrap">
     <div class="faq-header reveal">
-      <span class="section-label">Preguntas sobre diseño web y CRM Tokko</span>
+      <span class="section-label">Preguntas sobre diseño web</span>
       <h2 class="section-title" id="faq-title">Lo que solés<br /><em>preguntarnos.</em></h2>
     </div>
 
     <details class="faq-item reveal">
       <summary>¿Qué es ARTERIX? <span class="faq-icon" aria-hidden="true"></span></summary>
-      <p class="faq-answer">ARTERIX es una agencia de sitios web y soluciones digitales con base en Escobar (El Naudir), provincia de Buenos Aires. Diseñamos sitios web a medida, integramos CRM como Tokko y automatizamos procesos para negocios de Escobar y la zona norte.</p>
+      <p class="faq-answer">ARTERIX es una agencia de sitios web y soluciones digitales con base en Escobar (El Naudir), provincia de Buenos Aires. Diseñamos sitios web a medida y automatizamos procesos para negocios de Escobar y la zona norte.</p>
     </details>
     <details class="faq-item reveal">
       <summary>¿Qué son las soluciones digitales y qué incluyen? <span class="faq-icon" aria-hidden="true"></span></summary>
-      <p class="faq-answer">Son las herramientas digitales que ordenan un negocio y lo ayudan a crecer. En ARTERIX hacemos tres: diseño de sitios web a medida, integración y personalización de CRM (con foco en Tokko) y automatización de procesos.</p>
+      <p class="faq-answer">Son las herramientas digitales que ordenan un negocio y lo ayudan a crecer. En ARTERIX hacemos dos: diseño de sitios web a medida y automatización de procesos.</p>
     </details>
     <details class="faq-item reveal">
       <summary>¿Necesito saber de tecnología? <span class="faq-icon" aria-hidden="true"></span></summary>
@@ -438,23 +384,11 @@
       <p class="faq-answer">ARTERIX está en Escobar (El Naudir), provincia de Buenos Aires. Trabajamos con negocios de Escobar, de la zona norte del Gran Buenos Aires y del resto de AMBA.</p>
     </details>
     <details class="faq-item reveal">
-      <summary>¿Qué es el CRM Tokko y cómo me ayuda? <span class="faq-icon" aria-hidden="true"></span></summary>
-      <p class="faq-answer">Tokko es un CRM diseñado para gestionar clientes, propiedades y operaciones. Te lo implementamos y personalizamos para que automatices seguimientos, respuestas y publicaciones en portales desde un solo lugar.</p>
-    </details>
-    <details class="faq-item reveal">
-      <summary>¿Pueden integrar el CRM con mi sitio web? <span class="faq-icon" aria-hidden="true"></span></summary>
-      <p class="faq-answer">Sí. Integramos Tokko CRM con tu sitio web, WhatsApp, portales inmobiliarios y las herramientas que ya uses, para que todo funcione conectado y sin carga manual.</p>
-    </details>
-    <details class="faq-item reveal">
-      <summary>¿Ya uso Tokko, pueden personalizarlo? <span class="faq-icon" aria-hidden="true"></span></summary>
-      <p class="faq-answer">Sí. Si ya trabajás con Tokko CRM, revisamos cómo lo usás hoy y lo personalizamos: ordenamos la carga de datos, armamos automatizaciones de seguimiento y lo conectamos con tu sitio web y WhatsApp.</p>
-    </details>
-    <details class="faq-item reveal">
       <summary>¿Qué es la automatización de procesos? <span class="faq-icon" aria-hidden="true"></span></summary>
       <p class="faq-answer">Es dejar que el sistema haga solo las tareas repetitivas: responder consultas, avisar al equipo, registrar contactos y hacer seguimientos. Así tu equipo dedica el tiempo a cerrar negocios.</p>
     </details>
     <details class="faq-item reveal">
-      <summary>¿Cuánto sale un sitio web o una integración con Tokko? <span class="faq-icon" aria-hidden="true"></span></summary>
+      <summary>¿Cuánto sale un sitio web? <span class="faq-icon" aria-hidden="true"></span></summary>
       <p class="faq-answer">Depende del alcance de cada proyecto. Escribinos por WhatsApp y, después de entender qué necesitás, te pasamos un presupuesto claro.</p>
     </details>
   </div>
@@ -464,9 +398,6 @@
      CTA FINAL — cierre con pregunta + botón
      ============================================ -->
 <section id="cta-section" aria-label="Llamada a la acción">
-  <div class="stars-field" aria-hidden="true"></div>
-  <div class="cta-float cf1" aria-hidden="true"></div>
-  <div class="cta-float cf2" aria-hidden="true"></div>
   <h2 class="cta-big-text reveal">
     ¿Tu negocio ya vive<br /><em>en internet?</em>
   </h2>
@@ -488,29 +419,25 @@
      FOOTER  (igual al sitio de referencia)
      ============================================ -->
 <footer id="footer" role="contentinfo">
-  <div class="stars-field" aria-hidden="true"></div>
   <span class="footer-bg-text" aria-hidden="true">ARTERIX</span>
   <div class="footer-top">
     <div class="footer-brand">
       <a href="#hero" aria-label="ARTERIX, ir al inicio">
         <img src="img/arterix-wordmark-white.png" alt="ARTERIX" width="831" height="300" class="logo-img" loading="lazy" />
       </a>
-      <p>ARTERIX es una agencia de sitios web y soluciones digitales en Escobar (El Naudir), Buenos Aires. Diseño web a medida, integración CRM Tokko y automatización para negocios de Escobar y la zona norte.</p>
+      <p>ARTERIX es una agencia de sitios web y soluciones digitales en Escobar (El Naudir), Buenos Aires. Diseño web a medida y automatización de procesos para negocios de Escobar y la zona norte.</p>
     </div>
     <div class="footer-col">
       <p class="footer-col-title">Navegación</p>
       <a href="#about">Nosotros</a>
       <a href="#para-quien">Para quién es</a>
       <a href="#process">Proceso de trabajo</a>
-      <a href="#crm">CRM Tokko en la web</a>
       <a href="#faq">Preguntas frecuentes</a>
     </div>
     <div class="footer-col">
       <p class="footer-col-title">Servicios</p>
       <a href="diseno-web-escobar">Diseño de sitios web en Escobar</a>
       <a href="#incluye">Dominio y hosting</a>
-      <a href="integracion-crm-tokko">Integración CRM Tokko</a>
-      <a href="integracion-crm-tokko#automatizacion">Automatización de procesos</a>
     </div>
     <div class="footer-col">
       <p class="footer-col-title">Contacto</p>
@@ -561,7 +488,7 @@
       "@id": "https://sitio-arterix-final.vercel.app/#webpage",
       "url": "https://sitio-arterix-final.vercel.app/",
       "name": "ARTERIX | Agencia de diseño web en Escobar y zona norte",
-      "description": "ARTERIX es una agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, integración CRM y automatización. Escribinos.",
+      "description": "ARTERIX es una agencia de sitios web y soluciones digitales en Escobar y zona norte: diseño web a medida, dominio, hosting y automatización. Escribinos.",
       "inLanguage": "es-AR",
       "isPartOf": {
         "@id": "https://sitio-arterix-final.vercel.app/#website"
@@ -581,7 +508,7 @@
       "@id": "https://sitio-arterix-final.vercel.app/#business",
       "name": "ARTERIX",
       "alternateName": "ARTERIX Agencia de Sitios Web y Soluciones Digitales",
-      "description": "ARTERIX es una agencia de sitios web y soluciones digitales con base en Escobar (El Naudir), Buenos Aires. Diseñamos sitios web a medida, integramos y personalizamos CRM (con foco en Tokko) y automatizamos procesos para negocios de Escobar, la zona norte y AMBA.",
+      "description": "ARTERIX es una agencia de sitios web y soluciones digitales con base en Escobar (El Naudir), Buenos Aires. Diseñamos sitios web a medida y automatizamos procesos para negocios de Escobar, la zona norte y AMBA.",
       "url": "https://sitio-arterix-final.vercel.app/",
       "logo": {
         "@type": "ImageObject",
@@ -634,11 +561,7 @@
         "Diseño web en Escobar",
         "Agencia web",
         "Soluciones digitales",
-        "Integración CRM",
-        "CRM Tokko",
-        "Tokko Broker",
-        "Automatización de procesos",
-        "CRM inmobiliario"
+        "Automatización de procesos"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -662,28 +585,14 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Integración CRM Tokko",
-              "serviceType": "Implementación y personalización de CRM",
-              "url": "https://sitio-arterix-final.vercel.app/integracion-crm-tokko",
-              "provider": {
-                "@id": "https://sitio-arterix-final.vercel.app/#business"
-              },
-              "areaServed": "Escobar, zona norte y AMBA",
-              "description": "Implementamos y personalizamos Tokko CRM para gestionar clientes, propiedades y operaciones desde un solo lugar, con automatizaciones a medida."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
               "name": "Automatización de procesos",
               "serviceType": "Automatización de negocios",
-              "url": "https://sitio-arterix-final.vercel.app/integracion-crm-tokko#automatizacion",
+              "url": "https://sitio-arterix-final.vercel.app/",
               "provider": {
                 "@id": "https://sitio-arterix-final.vercel.app/#business"
               },
               "areaServed": "Escobar, zona norte y AMBA",
-              "description": "Automatizaciones personalizadas: respuestas automáticas, seguimiento de consultas e integración con WhatsApp y portales inmobiliarios."
+              "description": "Automatizaciones personalizadas: respuestas automáticas, seguimiento de consultas e integración con WhatsApp y las herramientas que ya usás."
             }
           }
         ]
@@ -702,7 +611,7 @@
           "name": "¿Qué es ARTERIX?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ARTERIX es una agencia de sitios web y soluciones digitales con base en Escobar (El Naudir), provincia de Buenos Aires. Diseñamos sitios web a medida, integramos CRM como Tokko y automatizamos procesos para negocios de Escobar y la zona norte."
+            "text": "ARTERIX es una agencia de sitios web y soluciones digitales con base en Escobar (El Naudir), provincia de Buenos Aires. Diseñamos sitios web a medida y automatizamos procesos para negocios de Escobar y la zona norte."
           }
         },
         {
@@ -710,7 +619,7 @@
           "name": "¿Qué son las soluciones digitales y qué incluyen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Son las herramientas digitales que ordenan un negocio y lo ayudan a crecer. En ARTERIX hacemos tres: diseño de sitios web a medida, integración y personalización de CRM (con foco en Tokko) y automatización de procesos."
+            "text": "Son las herramientas digitales que ordenan un negocio y lo ayudan a crecer. En ARTERIX hacemos dos: diseño de sitios web a medida y automatización de procesos."
           }
         },
         {
@@ -763,30 +672,6 @@
         },
         {
           "@type": "Question",
-          "name": "¿Qué es el CRM Tokko y cómo me ayuda?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tokko es un CRM diseñado para gestionar clientes, propiedades y operaciones. Te lo implementamos y personalizamos para que automatices seguimientos, respuestas y publicaciones en portales desde un solo lugar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Pueden integrar el CRM con mi sitio web?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Integramos Tokko CRM con tu sitio web, WhatsApp, portales inmobiliarios y las herramientas que ya uses, para que todo funcione conectado y sin carga manual."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Ya uso Tokko, pueden personalizarlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Si ya trabajás con Tokko CRM, revisamos cómo lo usás hoy y lo personalizamos: ordenamos la carga de datos, armamos automatizaciones de seguimiento y lo conectamos con tu sitio web y WhatsApp."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "¿Qué es la automatización de procesos?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -795,7 +680,7 @@
         },
         {
           "@type": "Question",
-          "name": "¿Cuánto sale un sitio web o una integración con Tokko?",
+          "name": "¿Cuánto sale un sitio web?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Depende del alcance de cada proyecto. Escribinos por WhatsApp y, después de entender qué necesitás, te pasamos un presupuesto claro."
@@ -808,9 +693,10 @@
 </script>
 
 <a href="https://wa.me/541134583302" target="_blank" rel="noopener" class="wa-float" aria-label="Contactar por WhatsApp">
-  <svg viewBox="0 0 32 32" width="32" height="32" fill="#fff"><path d="M16.004 2.002c-7.732 0-14.002 6.27-14.002 14.002 0 2.47.645 4.883 1.873 7.012L2 30l7.168-1.83A13.94 13.94 0 0 0 16.004 30c7.732 0 14.002-6.27 14.002-14.002S23.736 2.002 16.004 2.002Zm0 25.604a11.56 11.56 0 0 1-5.9-1.615l-.424-.252-4.252 1.088 1.104-4.148-.276-.44a11.55 11.55 0 0 1-1.774-6.183c0-6.393 5.2-11.594 11.594-11.594 6.393 0 11.594 5.2 11.594 11.594-.072 6.393-5.272 11.55-11.666 11.55Zm6.353-8.673c-.348-.176-2.06-1.016-2.38-1.132-.32-.116-.552-.176-.784.176s-.9 1.132-1.104 1.364c-.204.232-.408.26-.756.088-.348-.176-1.468-.54-2.796-1.724-1.032-.92-1.728-2.056-1.932-2.404-.204-.348-.02-.536.152-.708.156-.156.348-.408.524-.612.176-.204.232-.348.348-.58.116-.232.06-.436-.028-.612-.088-.176-.784-1.888-1.076-2.584-.284-.68-.572-.588-.784-.6h-.668c-.232 0-.612.088-.932.436s-1.22 1.192-1.22 2.908 1.248 3.372 1.424 3.604c.176.232 2.456 3.748 5.952 5.256.832.36 1.48.576 1.988.736.836.264 1.596.228 2.196.14.668-.1 2.06-.844 2.352-1.66.288-.816.288-1.516.204-1.66-.088-.148-.32-.232-.668-.408Z"/></svg>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.004 2.002c-7.732 0-14.002 6.27-14.002 14.002 0 2.47.645 4.883 1.873 7.012L2 30l7.168-1.83A13.94 13.94 0 0 0 16.004 30c7.732 0 14.002-6.27 14.002-14.002S23.736 2.002 16.004 2.002Zm0 25.604a11.56 11.56 0 0 1-5.9-1.615l-.424-.252-4.252 1.088 1.104-4.148-.276-.44a11.55 11.55 0 0 1-1.774-6.183c0-6.393 5.2-11.594 11.594-11.594 6.393 0 11.594 5.2 11.594 11.594-.072 6.393-5.272 11.55-11.666 11.55Zm6.353-8.673c-.348-.176-2.06-1.016-2.38-1.132-.32-.116-.552-.176-.784.176s-.9 1.132-1.104 1.364c-.204.232-.408.26-.756.088-.348-.176-1.468-.54-2.796-1.724-1.032-.92-1.728-2.056-1.932-2.404-.204-.348-.02-.536.152-.708.156-.156.348-.408.524-.612.176-.204.232-.348.348-.58.116-.232.06-.436-.028-.612-.088-.176-.784-1.888-1.076-2.584-.284-.68-.572-.588-.784-.6h-.668c-.232 0-.612.088-.932.436s-1.22 1.192-1.22 2.908 1.248 3.372 1.424 3.604c.176.232 2.456 3.748 5.952 5.256.832.36 1.48.576 1.988.736.836.264 1.596.228 2.196.14.668-.1 2.06-.844 2.352-1.66.288-.816.288-1.516.204-1.66-.088-.148-.32-.232-.668-.408Z"/></svg>
+  <span>Escribinos</span>
 </a>
 
-<script src="java.script/main.js?v=2"></script>
+<script src="java.script/main.js?v=3"></script>
 </body>
 </html>

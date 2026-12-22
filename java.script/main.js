@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (pct === 100) {
       setTimeout(() => {
         loadingScreen.classList.add('exit');
+        document.documentElement.classList.add('is-ready');
         document.body.style.overflow = '';
       }, 150);
     }
@@ -69,50 +70,50 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileMenu = document.getElementById('mobile-menu');
   if (hamburger && mobileMenu) {
     hamburger.addEventListener('click', () => {
-      hamburger.classList.toggle('active');
-      mobileMenu.classList.toggle('open');
+      const open = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('active', open);
+      hamburger.setAttribute('aria-expanded', open);
       document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
     });
     mobileMenu.querySelectorAll('a').forEach(a => {
       a.addEventListener('click', () => {
         hamburger.classList.remove('active');
         mobileMenu.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
         document.body.style.overflow = '';
       });
     });
   }
 
   /* ============================================
-     HERO LIGHT TRAILS — Parallax
+     TITULAR DEL HERO — letra por letra
      ============================================ */
-  const heroSection = document.getElementById('hero');
-  const parallaxLayers = document.querySelectorAll('.trails-parallax');
-
-  if (heroSection && parallaxLayers.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let mx = 0.5, my = 0.5, cx2 = 0.5, cy2 = 0.5;
-
-    heroSection.addEventListener('mousemove', (e) => {
-      const rect = heroSection.getBoundingClientRect();
-      mx = (e.clientX - rect.left) / rect.width;
-      my = (e.clientY - rect.top) / rect.height;
-    }, { passive: true });
-
-    heroSection.addEventListener('mouseleave', () => { mx = 0.5; my = 0.5; });
-
-    const depths = Array.from(parallaxLayers, function(l) { return parseFloat(l.dataset.depth) || 0; });
-
-    (function tickTrails() {
-      cx2 += (mx - cx2) * 0.03;
-      cy2 += (my - cy2) * 0.03;
-      var ox = (cx2 - 0.5) * 2;
-      var oy = (cy2 - 0.5) * 2;
-      for (var i = 0; i < parallaxLayers.length; i++) {
-        var d = depths[i];
-        parallaxLayers[i].style.transform = 'translate(' + (-ox * 18 * d) + 'px,' + (-oy * 12 * d) + 'px)';
-      }
-      requestAnimationFrame(tickTrails);
-    })();
-  }
+  document.querySelectorAll('[data-split]').forEach(title => {
+    const lines = [...title.querySelectorAll('.hl-line')];
+    const full = document.createElement('span');
+    full.className = 'sr-only';
+    full.textContent = lines.map(l => l.textContent.trim()).join(' ');
+    let i = 0;
+    lines.forEach(line => {
+      const words = line.textContent.trim().split(/\s+/);
+      line.textContent = '';
+      line.setAttribute('aria-hidden', 'true');
+      words.forEach((word, w) => {
+        const box = document.createElement('span');
+        box.className = 'w';
+        [...word].forEach(letter => {
+          const c = document.createElement('span');
+          c.className = 'c';
+          c.style.setProperty('--i', i++);
+          c.textContent = letter;
+          box.appendChild(c);
+        });
+        if (w) line.append(' ');
+        line.appendChild(box);
+      });
+    });
+    title.prepend(full);
+  });
 
   /* ============================================
      SCROLL REVEAL
@@ -166,10 +167,10 @@ document.addEventListener('DOMContentLoaded', () => {
           setTimeout(() => {
             const circle = s.querySelector('.tl-circle');
             if (circle) {
-              circle.style.borderColor = '#015df4';
-              circle.style.background  = '#015df4';
-              circle.style.color       = '#fff';
-              circle.style.boxShadow   = '0 0 28px rgba(1,93,244,0.55)';
+              circle.style.borderColor = 'var(--text)';
+              circle.style.background  = 'var(--text)';
+              circle.style.color       = 'var(--bg)';
+              circle.style.boxShadow   = '0 0 32px rgba(245,245,247,0.16)';
             }
           }, i * 380);
         });
@@ -350,25 +351,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-
-  /* ============================================
-     AURORA BLOB 3 TRACKS MOUSE
-     ============================================ */
-  const ab3 = document.querySelector('.ab3');
-  if (ab3) {
-    let tx = window.innerWidth / 2, ty = window.innerHeight / 2;
-    let cx = tx, cy = ty;
-    document.addEventListener('mousemove', e => { tx = e.clientX; ty = e.clientY; }, { passive: true });
-    (function trackAurora() {
-      cx += (tx - cx) * 0.018;
-      cy += (ty - cy) * 0.018;
-      ab3.style.left      = (cx - 225) + 'px';
-      ab3.style.top       = (cy - 225) + 'px';
-      ab3.style.transform = 'none';
-      ab3.style.animation = 'none';
-      requestAnimationFrame(trackAurora);
-    })();
-  }
 
   /* END */
 });
