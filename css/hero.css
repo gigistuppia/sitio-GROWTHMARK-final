@@ -272,7 +272,6 @@ html:not(.is-ready) .hero-stat::before { animation-play-state: paused; }
   100%     { transform: translateZ(0) rotate(360deg); }
 }
 .btn-label { display: inline-flex; align-items: center; gap: 10px; }
-.btn-tag { font-family: var(--font-mono); font-size: 12px; font-weight: 400; opacity: 0.6; }
 .btn-quiet { transition: background-color 0.2s var(--ease-css); }
 .btn-quiet:hover { background: rgba(255, 255, 255, 0.1); }
 
@@ -294,6 +293,39 @@ html:not(.is-ready) .hero-stat::before { animation-play-state: paused; }
 }
 #mobile-menu:not(.open) .spark-slide,
 #mobile-menu:not(.open) .spark-spin { animation-play-state: paused; }
+
+/* Hover elástico: java.script/hover.js */
+.has-hover-shape :is(.btn-spark, .btn-spark-light, .btn-quiet) { cursor: none; }
+.hover-shape {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2147483000;
+  background: #fff;
+  mix-blend-mode: difference;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, width, height;
+  transition: opacity 0.2s var(--ease-css), background-color 0.25s var(--ease-css);
+}
+.hover-shape.is-on { opacity: 1; }
+.hover-shape[data-state="wrap"] { background: var(--wrap); mix-blend-mode: screen; }
+.hover-ripple {
+  position: fixed;
+  z-index: 2147483000;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation: hoverRipple 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes hoverRipple {
+  from { opacity: 0.9; transform: scale(0.3); }
+  to   { opacity: 0; transform: scale(1.4); }
+}
 
 /* --- Métricas --- */
 .hero-stats-wrap {
