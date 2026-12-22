@@ -273,8 +273,6 @@ a, button, summary, label,
 
 /* --- Botones: sin brillo en loop ni pulso permanente --- */
 .btn-primary::after { display: none; }
-.cta-btn { animation: none; box-shadow: 0 8px 40px rgba(245,245,247,0.122); }
-#mobile-menu .mobile-cta { background: var(--brand-blue); }
 
 /* --- Footer: lo que antes eran estilos inline --- */
 
@@ -320,12 +318,10 @@ a, button, summary, label,
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.btn-primary, .cta-btn, #mobile-menu .mobile-cta { background: var(--text); color: var(--bg); }
-.btn-primary::before, .cta-btn::before { background: var(--brand-blue); }
-.btn-primary, .cta-btn { transition: color 0.3s var(--ease), transform 0.4s var(--ease), box-shadow 0.5s var(--ease); }
-.btn-primary:hover, .cta-btn:hover { color: #fff; }
-.cta-btn { box-shadow: 0 8px 48px rgba(245,245,247,0.12); }
-.cta-btn svg { position: relative; z-index: 1; }
+.btn-primary { background: var(--text); color: var(--bg); }
+.btn-primary::before { background: var(--brand-blue); }
+.btn-primary { transition: color 0.3s var(--ease), transform 0.4s var(--ease), box-shadow 0.5s var(--ease); }
+.btn-primary:hover { color: #fff; }
 .faq-item summary:hover { color: var(--brand-blue-2); }
 .why-col--solution .why-tag { color: var(--text); }
 .why-col--solution .why-list li svg { color: var(--brand-blue-2); }
@@ -490,3 +486,12 @@ a, button, summary, label,
   .footer-glow { height: 100px; }
 }
 @media (prefers-reduced-motion: reduce) { .footer-status-dot > span { animation: none; } }
+
+@media (max-width: 767px) {
+  #cta-section { padding: 128px 24px; }
+  .cta-btn {
+    padding: 18px clamp(12px, calc((100vw - 304px) / 2), 28px);
+    font-size: 17px;
+  }
+  .cta-btn .btn-label { gap: 8px; }
+}

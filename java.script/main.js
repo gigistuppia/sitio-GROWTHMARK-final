@@ -327,7 +327,7 @@ document.addEventListener('DOMContentLoaded', () => {
      RIPPLE EFFECT ON ALL BUTTONS
      ============================================ */
   document.querySelectorAll(
-    '.btn-primary, .btn-outline, .nav-cta, .cta-btn, .btn-submit, .filter-btn, .slider-btn, .mobile-cta, .nav-links a'
+    '.btn-primary, .btn-outline, .btn-submit, .filter-btn, .slider-btn, .nav-links a'
   ).forEach(btn => {
     btn.addEventListener('click', function(e) {
       const r = document.createElement('span');

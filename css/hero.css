@@ -100,30 +100,12 @@
 }
 .nav-icon:hover { color: var(--text); transform: translateY(-2px); }
 .nav-cta {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
   margin-left: 8px;
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: var(--text);
-  color: var(--bg);
+  padding: 9px 20px;
   font-size: 13px;
   font-weight: 600;
   line-height: 1.4;
-  transition: color 0.3s var(--ease), transform 0.4s var(--ease);
 }
-.nav-cta::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: var(--brand-blue);
-  transform: translateY(101%);
-  transition: transform 0.5s var(--ease);
-}
-.nav-cta:hover { color: #fff; }
-.nav-cta:hover::before { transform: translateY(0); }
 
 .hamburger {
   display: none;
@@ -230,28 +212,30 @@ html:not(.is-ready) .hero-stat::before { animation-play-state: paused; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 16px 36px;
+  gap: 10px;
+  padding: 14px 36px;
   border: 2px solid transparent;
   border-radius: 999px;
   color: #fff;
   font-size: 17px;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.53;
+  letter-spacing: -0.011em;
   white-space: nowrap;
 }
-.btn-spark {
+.btn-spark, .btn-spark-light {
   position: relative;
   z-index: 0;
   overflow: hidden;
   border-color: rgba(255, 255, 255, 0.14);
   box-shadow: inset 0 -8px 10px rgba(255, 255, 255, 0.12);
-  transition: transform 0.3s var(--ease2), box-shadow 0.3s var(--ease2);
+  transition: transform 0.3s var(--ease-css), box-shadow 0.3s var(--ease-css);
 }
-.btn-spark:hover {
+.btn-spark:hover, .btn-spark-light:hover {
   transform: translateY(-1px);
   box-shadow: inset 0 -6px 10px rgba(255, 255, 255, 0.247), 0 0 28px rgba(255, 255, 255, 0.12);
 }
-.btn-spark:active { transform: translateY(1px); box-shadow: inset 0 -10px 10px rgba(255, 255, 255, 0.247); }
+.btn-spark:active, .btn-spark-light:active { transform: translateY(1px); box-shadow: inset 0 -10px 10px rgba(255, 255, 255, 0.247); }
 .spark {
   position: absolute;
   inset: 0;
@@ -282,15 +266,34 @@ html:not(.is-ready) .hero-stat::before { animation-play-state: paused; }
 }
 @keyframes sparkSlide { to { transform: translate(calc(100cqw - 100%)); } }
 @keyframes sparkSpin {
-  0%       { transform: rotate(0deg); }
-  15%, 35% { transform: rotate(90deg); }
-  65%, 85% { transform: rotate(270deg); }
-  100%     { transform: rotate(360deg); }
+  0%       { transform: translateZ(0) rotate(0deg); }
+  15%, 35% { transform: translateZ(0) rotate(90deg); }
+  65%, 85% { transform: translateZ(0) rotate(270deg); }
+  100%     { transform: translateZ(0) rotate(360deg); }
 }
 .btn-label { display: inline-flex; align-items: center; gap: 10px; }
 .btn-tag { font-family: var(--font-mono); font-size: 12px; font-weight: 400; opacity: 0.6; }
-.btn-quiet { transition: background-color 0.2s var(--ease2); }
+.btn-quiet { transition: background-color 0.2s var(--ease-css); }
 .btn-quiet:hover { background: rgba(255, 255, 255, 0.1); }
+
+/* Versión blanca: el destello corre por un aro separado del relleno */
+.btn-spark-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 999px;
+  color: var(--bg);
+  white-space: nowrap;
+}
+.btn-spark-light .spark-backdrop {
+  inset: 4px;
+  background: var(--text);
+  box-shadow: 0 0 0 2.5px var(--ink-black);
+}
+#mobile-menu:not(.open) .spark-slide,
+#mobile-menu:not(.open) .spark-spin { animation-play-state: paused; }
 
 /* --- Métricas --- */
 .hero-stats-wrap {
