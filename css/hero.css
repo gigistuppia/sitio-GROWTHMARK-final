@@ -1,5 +1,5 @@
 /* ============================================
-   ARTERIX — Aviso, header, hero y métricas
+   ARTERIX — Header, hero y métricas
    ============================================ */
 
 :root {
@@ -8,37 +8,7 @@
   --header-h: 56px;
   --nav-text: #C7C7CC;
   --hairline-soft: rgba(245, 245, 247, 0.12);
-  --glow-blue: 0 0 0 4px rgba(0, 113, 227, 0.24);
 }
-
-/* --- Aviso superior --- */
-.notice {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 40px;
-  padding: 8px 24px;
-  background: var(--bg);
-  border-bottom: 1px solid rgba(0, 113, 227, 0.32);
-  font-size: 13px;
-  font-weight: 500;
-  line-height: 1.4;
-  color: var(--text);
-}
-.notice-badge {
-  flex-shrink: 0;
-  padding: 4px 12px;
-  border-radius: 999px;
-  background: var(--brand-blue);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 600;
-  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
-}
-.notice-badge:hover { transform: translateY(-1px); box-shadow: var(--glow-blue); }
 
 /* --- Header --- */
 #navbar {
@@ -177,7 +147,7 @@
 .hero-headline .c {
   display: inline-block;
   opacity: 0;
-  animation: letterIn 0.9s var(--ease) calc(0.55s + var(--i) * 26ms) forwards;
+  animation: letterIn 0.9s var(--ease) calc(0.1s + var(--i) * 26ms) forwards;
 }
 @keyframes letterIn {
   from { opacity: 0; transform: translateY(0.36em); filter: blur(12px); }
@@ -196,16 +166,17 @@
 .hero-ctas { display: flex; align-items: center; justify-content: center; gap: 16px; }
 .hero-note { margin-top: 24px; font-size: 13px; color: var(--ink-mute); }
 
-.rise { opacity: 0; animation: riseIn 0.9s var(--ease) var(--d, 0.5s) forwards; }
+.rise { opacity: 0; animation: riseIn 0.9s var(--ease) calc(var(--d, 0.5s) - 0.45s) forwards; }
 @keyframes riseIn {
   from { opacity: 0; transform: translateY(16px); filter: blur(8px); }
   to   { opacity: 1; transform: none; filter: blur(0); }
 }
 
-/* Las entradas esperan a que se levante el loader */
-html:not(.is-ready) .hero-headline .c,
-html:not(.is-ready) .rise,
-html:not(.is-ready) .hero-stat::before { animation-play-state: paused; }
+/* El titular se muestra recién cuando main.js lo separó en letras */
+@media (scripting: enabled) {
+  [data-split]:not(.is-split) { opacity: 0; animation: titleFallback 0s 3s forwards; }
+}
+@keyframes titleFallback { to { opacity: 1; } }
 
 /* Botón con destello que recorre el borde */
 .btn-spark, .btn-quiet {
@@ -357,7 +328,7 @@ html:not(.is-ready) .hero-stat::before { animation-play-state: paused; }
   background: var(--text);
   transform: scaleX(0);
   transform-origin: left;
-  animation: statDraw 1.6s var(--ease) calc(1.3s + var(--n, 0) * 0.12s) forwards;
+  animation: statDraw 1.6s var(--ease) calc(0.85s + var(--n, 0) * 0.12s) forwards;
 }
 @keyframes statDraw {
   0%   { opacity: 1; transform: scaleX(0); }
@@ -416,7 +387,6 @@ html:not(.is-ready) .hero-stat::before { animation-play-state: paused; }
 }
 @media (max-width: 767px) {
   :root { --shell-pad: 24px; }
-  .notice { justify-content: space-between; padding: 8px 24px; font-size: 12.5px; }
   .nav-icon, .nav-cta { display: none; }
   .hamburger { margin-right: -8px; }
   #hero { padding: 40px 0 56px; }

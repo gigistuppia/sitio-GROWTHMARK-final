@@ -89,61 +89,6 @@ body::before {
   background: rgba(245,245,247,0.105);
 }
 
-/* ============================================
-   LOADING SCREEN
-   ============================================ */
-#loading-screen {
-  position: fixed;
-  inset: 0;
-  background: var(--bg);
-  z-index: 99990;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 48px;
-  transition: transform 1s var(--ease), opacity 0.55s ease 0.35s;
-}
-#loading-screen.exit {
-  transform: translateY(-100%);
-  opacity: 0;
-}
-.loading-logo {
-  opacity: 0;
-  transform: translateY(20px);
-  filter: blur(6px);
-  animation: loadLogoIn 1s var(--ease) 0.3s forwards;
-}
-.loading-logo-img { height: 40px; width: auto; display: block; }
-
-@keyframes loadLogoIn {
-  to { opacity: 1; transform: translateY(0); filter: blur(0); }
-}
-
-.loading-bar-wrap {
-  width: 260px;
-  height: 2px;
-  background: var(--border);
-  position: relative;
-  overflow: visible;
-}
-.loading-bar {
-  position: absolute;
-  left: 0; top: 0;
-  height: 100%;
-  background: linear-gradient(to right, var(--accent1), var(--accent2));
-  width: 0%;
-  transition: width 0.1s linear;
-  box-shadow: 0 0 8px rgba(245,245,247,0.315), 0 0 22px rgba(245,245,247,0.122);
-}
-.loading-pct {
-  font-size: 12px;
-  letter-spacing: 4px;
-  color: var(--text2);
-  font-weight: 400;
-  text-transform: uppercase;
-}
-
 /* Header, hero y botón de WhatsApp: css/hero.css */
 
 /* Mobile overlay */

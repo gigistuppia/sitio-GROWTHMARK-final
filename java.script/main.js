@@ -2,29 +2,7 @@
    ARTERIX — Main JavaScript
    ============================================ */
 
-document.addEventListener('DOMContentLoaded', () => {
-
-  /* ============================================
-     LOADING SCREEN
-     ============================================ */
-  const loadingScreen = document.getElementById('loading-screen');
-  const loadingBar    = document.querySelector('.loading-bar');
-  const loadingPct    = document.querySelector('.loading-pct');
-  let pct = 0;
-  const ticker = setInterval(() => {
-    pct += Math.random() * 18;
-    if (pct >= 100) { pct = 100; clearInterval(ticker); }
-    loadingBar.style.width = pct + '%';
-    loadingPct.textContent = Math.floor(pct) + '%';
-    if (pct === 100) {
-      setTimeout(() => {
-        loadingScreen.classList.add('exit');
-        document.documentElement.classList.add('is-ready');
-        document.body.style.overflow = '';
-      }, 150);
-    }
-  }, 55);
-  document.body.style.overflow = 'hidden';
+(() => {
 
   /* ============================================
      CUSTOM CURSOR
@@ -113,6 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
     title.prepend(full);
+    title.classList.add('is-split');
   });
 
   /* ============================================
@@ -353,4 +332,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   /* END */
-});
+})();

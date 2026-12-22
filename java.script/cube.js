@@ -14,8 +14,11 @@ if (cube) {
 
   const playVideo = () => {
     if (!video.src) video.src = video.dataset.src;
-    video.play().catch(() => {});
+    video.play().catch(() => window.addEventListener('pointerup', update, { once: true }));
   };
+
+  // stop()/play() de Spline dejan la escena congelada: se corta solo el dibujo
+  const draw = on => app?._renderer?.setAnimationLoop(on ? app.render : null);
 
   const pageLoaded = new Promise(done => {
     if (document.readyState === 'complete') done();
@@ -31,8 +34,8 @@ if (cube) {
       await scene.load(SCENE);
       app = scene;
       cube.classList.add('is-3d');
-      video.pause();
-      if (!visible) app.stop();
+      video.addEventListener('transitionend', () => video.pause(), { once: true });
+      update();
     } catch {
       cube.classList.add('no-3d');
       if (visible) playVideo();
@@ -43,13 +46,14 @@ if (cube) {
     if (still.matches) return;
     const use3D = wide.matches && !cube.classList.contains('no-3d');
     if (!visible) {
-      if (app) app.stop();
+      draw(false);
       video.pause();
     } else if (use3D) {
-      if (app) app.play();
-      else if (!starting) start3D();
+      if (app) return draw(true);
+      playVideo();
+      if (!starting) start3D();
     } else {
-      if (app) app.stop();
+      draw(false);
       playVideo();
     }
   };
