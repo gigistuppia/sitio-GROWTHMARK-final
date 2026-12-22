@@ -45,33 +45,14 @@ a, button, summary, label,
 #about .about-right { overflow: visible; min-height: auto; }
 #about .about-right::before { display: none; }
 
-.about-cta {
-  position: relative;
-  display: grid; place-items: center;
-  width: min(400px, 92%); aspect-ratio: 1; border-radius: 50%;
-  margin: 0 auto;
-  text-decoration: none;
-  background: radial-gradient(circle at 50% 38%, rgba(245,245,247,0.049), var(--bg2) 70%);
-  box-shadow: inset 0 0 40px rgba(245,245,247,0.035);
-  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.about-cta-ring {
-  position: absolute; inset: 0; border-radius: 50%; padding: 2px;
-  background: conic-gradient(from 0deg, var(--accent1), var(--accent2), var(--accent1));
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor; mask-composite: exclude;
-  animation: orbSpin 7s linear infinite;
-}
-.about-cta:hover { transform: scale(1.03); box-shadow: 0 0 40px rgba(245,245,247,0.087); }
-.about-cta:hover .about-cta-ring { animation-duration: 5s; }
-.about-cta:active { transform: scale(0.99); }
-.about-cta-inner { text-align: center; width: 100%; padding: 0 6%; display: grid; place-items: center; }
-.about-cta-logo {
-  width: 85%; height: auto; opacity: 0.92;
-  transition: opacity 0.6s var(--ease);
-}
-.about-cta:hover .about-cta-logo { opacity: 1; }
-@media (prefers-reduced-motion: reduce) { .about-cta-ring { animation: none; } }
+
+
+
+
+
+
+
+@media (prefers-reduced-motion: reduce) {  }
 
 /* ============================================
    POR QUÉ (problema → solución)
@@ -138,15 +119,7 @@ a, button, summary, label,
 }
 
 /* SEO: dato NAP visible en el footer */
-.footer-nap {
-  display: block;
-  font-style: normal;
-  font-size: 14px;
-  font-weight: 300;
-  line-height: 1.5;
-  color: var(--text2);
-  margin-bottom: 12px;
-}
+
 
 .about-body a { color: inherit; text-decoration: underline; text-decoration-color: rgba(255,255,255,0.3); text-underline-offset: 4px; }
 .about-body a:hover { text-decoration-color: var(--accent1); }
@@ -165,21 +138,9 @@ a, button, summary, label,
 @media (max-width: 767px) { .prose-section { padding: 64px 24px; } }
 
 /* Footer social icons */
-.footer-social {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-}
-.footer-social a {
-  color: var(--text2);
-  transition: color 0.3s cubic-bezier(0.22, 1, 0.36, 1), transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-  display: grid;
-  place-items: center;
-}
-.footer-social a:hover {
-  color: var(--accent1);
-  transform: scale(1.15);
-}
+
+
+
 
 /* ============================================
    PULIDO — sistema unificado
@@ -198,12 +159,11 @@ a, button, summary, label,
 }
 
 /* --- Grilla: todas las secciones comparten el mismo ancho y borde izquierdo --- */
-.about-grid, .include-header, .bento, .why-grid, .proc-wrap,
-.services-grid--3, .link-row, .footer-top, .footer-bottom {
+.about-grid, .include-header, .bento, .why-grid, .proc-wrap, .services-grid--3, .link-row {
   max-width: var(--container);
 }
-.footer-top, .footer-bottom { margin-left: auto; margin-right: auto; }
-@media (min-width: 1200px) { .about-grid { grid-template-columns: 1.15fr 0.85fr; } }
+
+@media (min-width: 1200px) { .about-grid { grid-template-columns: 0.85fr 1.15fr; gap: 48px; } }
 .about-left { padding-left: 0; }
 .include-header--center { text-align: center; }
 .faq-header .section-title { margin-bottom: 0; }
@@ -259,7 +219,7 @@ a, button, summary, label,
 .tl-step h3 { font-family: var(--font-display); font-size: 19px; letter-spacing: -0.02em; }
 .tl-step p { font-size: 15px; max-width: 240px; }
 .faq-answer { font-size: 16.5px; font-weight: 400; line-height: 1.75; max-width: 68ch; }
-.footer-brand p, .footer-col a, .footer-nap { font-size: 14.5px; font-weight: 400; }
+
 .prose p, .prose li { font-weight: 400; }
 
 /* --- Qué vas a lograr: lista editorial (ya no repite la grilla de tarjetas) --- */
@@ -317,22 +277,9 @@ a, button, summary, label,
 #mobile-menu .mobile-cta { background: var(--brand-blue); }
 
 /* --- Footer: lo que antes eran estilos inline --- */
-.footer-col a.footer-wa {
-  display: inline-block;
-  margin-top: 16px;
-  padding: 10px 24px;
-  border: 1px solid var(--accent1);
-  border-radius: 40px;
-  color: var(--accent2);
-  font-size: 13px;
-  transition: background 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.3s var(--ease);
-}
-.footer-col a.footer-wa:hover {
-  background: var(--brand-blue);
-  border-color: var(--brand-blue);
-  color: var(--text);
-}
-.footer-legal { display: flex; gap: 24px; }
+
+
+
 
 /* --- Ritmo vertical: no todas las secciones respiran igual --- */
 @media (min-width: 1200px) {
@@ -349,7 +296,7 @@ a, button, summary, label,
   .about-body { font-size: 17px; }
   .outcome { grid-template-columns: 1fr; gap: 12px; padding: 32px 0; }
   .outcome-desc { grid-column: 1; font-size: 16px; }
-  .footer-legal { justify-content: center; }
+
 }
 
 /* --- Movimiento reducido: todo visible, sin animaciones --- */
@@ -383,3 +330,163 @@ a, button, summary, label,
 .why-col--solution .why-tag { color: var(--text); }
 .why-col--solution .why-list li svg { color: var(--brand-blue-2); }
 .bento-icon, .service-icon, .service-card:hover .service-icon { color: var(--text); }
+
+/* ============================================
+   DADO 3D
+   ============================================ */
+.cube {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+  filter: grayscale(1);
+}
+.cube canvas, .cube video { position: absolute; transition: opacity 1s var(--ease); }
+.cube canvas { inset: 0; display: block; width: 100%; height: 100%; opacity: 0; }
+.cube video {
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: screen;
+}
+.cube.is-3d canvas { opacity: 1; }
+.cube.is-3d video { opacity: 0; }
+.cube-credit {
+  position: absolute;
+  right: 12px;
+  bottom: 4px;
+  display: none;
+  font-size: 11px;
+  color: var(--ink-mute);
+  transition: color 0.3s var(--ease);
+}
+.cube-credit:hover { color: var(--text); }
+.cube.is-3d .cube-credit { display: block; }
+@media (max-width: 1023px) {
+  .cube { height: 320px; }
+  .cube video { width: 320px; height: 320px; }
+  .cube.is-3d canvas, .cube.is-3d .cube-credit { display: none; }
+  .cube.is-3d video { opacity: 1; }
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer-section {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+.footer-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 40%;
+  height: 1px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(143, 143, 143, 0.67) 50%, transparent);
+}
+.footer-glow {
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 70%;
+  height: 300px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background: radial-gradient(closest-side, rgba(200, 200, 200, 0.1), transparent);
+}
+.footer {
+  position: relative;
+  display: flex;
+  gap: 32px;
+  max-width: calc(var(--container) + 48px);
+  margin: 0 auto;
+  padding: 144px 24px;
+}
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  min-width: 300px;
+}
+.footer-nap { font-size: 12px; font-style: normal; line-height: 1.67; color: var(--text2); }
+.footer-nap a { transition: color 0.15s var(--ease2); }
+.footer-nap a:hover { color: var(--text); }
+.footer-social { display: flex; gap: 16px; }
+.footer-social a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.1), transparent 70%);
+  color: var(--text);
+  transition: background-color 0.15s var(--ease2), transform 0.4s var(--ease);
+}
+.footer-social a:hover { background-color: rgba(221, 234, 248, 0.08); transform: translateY(-2px); }
+.footer-status {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px 8px 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--text);
+}
+.footer-status-surface, .footer-status-shine { position: absolute; inset: 0; pointer-events: none; }
+.footer-status-surface {
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.8));
+  opacity: 0.1;
+  transition: opacity 0.3s cubic-bezier(0.36, 0.66, 0.6, 1);
+}
+.footer-status:hover .footer-status-surface { opacity: 0.18; }
+.footer-status-shine { border-radius: inherit; box-shadow: inset 0 1px 1px #fff; opacity: 0.05; }
+.footer-status:hover .footer-status-shine { opacity: 0.1; }
+.footer-status-dot { position: relative; flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); }
+.footer-status-dot > span {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: inherit;
+  animation: statusPulse 1.5s cubic-bezier(0.36, 0.66, 0.6, 1) infinite;
+}
+@keyframes statusPulse {
+  0%, 100% { transform: scale(1); opacity: 0; }
+  50%      { transform: scale(1.8); opacity: 0.4; }
+}
+.footer-copy { font-size: 12px; color: var(--ink-mute); }
+.footer-columns { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px; width: 100%; }
+.footer-column { display: flex; flex-direction: column; gap: 16px; }
+.footer-column-title { margin: 0 0 8px 4px; font-size: 14px; line-height: 20px; color: var(--text); }
+.footer-column ul { display: flex; flex-direction: column; gap: 16px; list-style: none; }
+.footer-column li { line-height: 24px; }
+.footer-column a {
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text2);
+  transition: color 0.15s var(--ease2);
+}
+.footer-column a:hover, .footer-column a:focus-visible { color: var(--text); }
+@media (max-width: 1023px) {
+  .footer-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .footer { flex-direction: column; gap: 48px; padding: 96px 24px; }
+  .footer-contact { min-width: 0; }
+  .footer-glow { height: 100px; }
+}
+@media (prefers-reduced-motion: reduce) { .footer-status-dot > span { animation: none; } }
