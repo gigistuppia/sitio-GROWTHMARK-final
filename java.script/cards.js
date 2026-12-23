@@ -1,4 +1,4 @@
-const targets = [...document.querySelectorAll('.services-grid--3 .service-card, .why-col, .orbit-stage')];
+const targets = [...document.querySelectorAll('.services-grid--3 .service-card, .orbit-stage')];
 
 if (targets.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const clamp = value => Math.min(1, Math.max(0, value));
