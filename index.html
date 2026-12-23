@@ -51,7 +51,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/styles.css?v=16" />
-  <link rel="stylesheet" href="css/sales.css?v=12" />
+  <link rel="stylesheet" href="css/sales.css?v=13" />
   <link rel="stylesheet" href="css/hero.css?v=5" />
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -275,92 +275,69 @@
       <span class="section-label">Programas a medida</span>
       <h2 class="section-title" id="programas-title">Si ayuda a tu negocio,<br /><em>lo creamos.</em></h2>
     </div>
-    <p class="prog-intro">Además de sitios web, hacemos <strong>programas de todo tipo</strong>: CRM, cotizadores, buscadores y lo que te haga falta. Todo personalizado, según cómo trabajás vos.</p>
+    <p class="prog-intro">Además de sitios web, hacemos <strong>programas de todo tipo</strong>, personalizados según cómo trabajás vos. Estos son algunos de los que ya creamos.</p>
   </div>
 
-  <div class="prog reveal">
-    <div class="prog-tabs" role="tablist" aria-label="Ejemplos de programas" aria-orientation="vertical">
-      <button class="prog-tab" type="button" role="tab" id="tab-crm" aria-controls="panel-crm" aria-selected="true">
-        <span class="prog-tab-name">CRM</span>
-        <span class="prog-tab-desc">Todas tus consultas en un solo lugar, y en qué quedó cada una.</span>
+  <div class="orbit reveal" role="group" aria-roledescription="carrusel" aria-label="Programas que hicimos">
+    <div class="orbit-stage">
+      <button class="orbit-card" type="button">
+        <span class="orbit-bar"><span class="orbit-name">Cotizador de telas</span><span class="orbit-tag">Cortinas y telas</span></span>
+        <img src="img/programas/cotizador-telas.webp" alt="Pantalla del cotizador con ambientes, medidas, IVA e instalación" width="1200" height="750" loading="lazy" decoding="async" draggable="false" />
       </button>
-      <button class="prog-tab" type="button" role="tab" id="tab-telas" aria-controls="panel-telas" aria-selected="false" tabindex="-1">
-        <span class="prog-tab-name">Cotizador de telas</span>
-        <span class="prog-tab-desc">Elegís la tela y los metros, y el precio sale solo.</span>
+      <button class="orbit-card" type="button">
+        <span class="orbit-bar"><span class="orbit-name">CRM inmobiliario</span><span class="orbit-tag">Inmobiliarias</span></span>
+        <img src="img/programas/crm-inmobiliario.webp" alt="Panel del CRM inmobiliario con propiedades por tipo y por operación" width="1200" height="750" loading="lazy" decoding="async" draggable="false" />
       </button>
-      <button class="prog-tab" type="button" role="tab" id="tab-prop" aria-controls="panel-prop" aria-selected="false" tabindex="-1">
-        <span class="prog-tab-name">Buscador de propiedades</span>
-        <span class="prog-tab-desc">Tus clientes filtran y encuentran lo que buscan.</span>
+      <button class="orbit-card" type="button">
+        <span class="orbit-bar"><span class="orbit-name">CRM ARTERIX</span><span class="orbit-tag">Ventas y clientes</span></span>
+        <img src="img/programas/crm-arterix.webp" alt="Tablero del CRM ARTERIX con clientes en recibido, cotizado, en proceso y finalizado" width="1200" height="750" loading="lazy" decoding="async" draggable="false" />
       </button>
-      <button class="prog-tab" type="button" role="tab" id="tab-idea" aria-controls="panel-idea" aria-selected="false" tabindex="-1">
-        <span class="prog-tab-name">Tu idea</span>
-        <span class="prog-tab-desc">¿Necesitás otra cosa? Contanos y la armamos.</span>
+      <button class="orbit-card" type="button">
+        <span class="orbit-bar"><span class="orbit-name">Visor de lotes</span><span class="orbit-tag">Barrios y desarrollos</span></span>
+        <img src="img/programas/visor-lotes.webp" alt="Estadísticas del visor de lotes con lotes por barrio y por estado" width="1200" height="750" loading="lazy" decoding="async" draggable="false" />
+      </button>
+      <button class="orbit-card" type="button">
+        <span class="orbit-bar"><span class="orbit-name">App de finanzas</span><span class="orbit-tag">Uso personal</span></span>
+        <img src="img/programas/finanzas.webp" alt="Pantalla de evolución de la app de finanzas con ingresos, gastos y ahorro" width="1200" height="750" loading="lazy" decoding="async" draggable="false" />
       </button>
     </div>
-
-    <div class="prog-window">
-      <div class="prog-bar"><span class="prog-bar-title">CRM</span><span class="prog-bar-note">Demo con datos de ejemplo</span></div>
-
-      <div class="prog-panel" role="tabpanel" id="panel-crm" aria-labelledby="tab-crm">
-        <p class="prog-hint">Tocá una consulta para pasarla a la etapa siguiente.</p>
-        <div class="crm"></div>
+    <div class="orbit-info">
+      <div class="orbit-texts">
+        <article class="orbit-text is-active">
+          <h3>Cotizador de telas</h3>
+          <p>Escribís qué cortinas lleva cada ambiente, con las medidas, y arma el presupuesto. Suma el costo, el IVA y la instalación, y lo deja listo en PDF para mandar.</p>
+        </article>
+        <article class="orbit-text">
+          <h3>CRM inmobiliario</h3>
+          <p>Junta las propiedades, las consultas y los números de la inmobiliaria en una sola pantalla. Con filtros por zona, tipo y precio para encontrar rápido lo que pide cada cliente.</p>
+        </article>
+        <article class="orbit-text">
+          <h3>CRM ARTERIX</h3>
+          <p>Es el que armamos para nuestra propia agencia. Muestra en qué etapa está cada cliente, qué hay que hacer hoy, qué presupuestos siguen abiertos y qué falta cobrar.</p>
+        </article>
+        <article class="orbit-text">
+          <h3>Visor de lotes</h3>
+          <p>Se carga la lista de lotes desde un Excel y queda lista para buscar por barrio, precio o estado. También muestra cuántos quedan disponibles y cuánto vale todo el inventario.</p>
+        </article>
+        <article class="orbit-text">
+          <h3>App de finanzas</h3>
+          <p>Le decís un gasto, hablando o escribiendo, y lo anota. Después te muestra en qué se fue la plata, cuánto ahorraste y cómo venís contra el mes anterior.</p>
+        </article>
       </div>
-
-      <div class="prog-panel" role="tabpanel" id="panel-telas" aria-labelledby="tab-telas" hidden>
-        <form class="quote">
-          <fieldset class="prog-field">
-            <legend>Tela</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="tela" value="18000" data-name="Lino" checked /><span>Lino</span></label>
-              <label class="chip"><input type="radio" name="tela" value="12500" data-name="Gabardina" /><span>Gabardina</span></label>
-              <label class="chip"><input type="radio" name="tela" value="21000" data-name="Blackout" /><span>Blackout</span></label>
-            </div>
-          </fieldset>
-          <div class="prog-field">
-            <label for="metros">Metros</label>
-            <div class="quote-range"><input type="range" id="metros" min="1" max="40" value="12" /><output class="quote-meters" for="metros">12 m</output></div>
-          </div>
-          <label class="quote-check"><input type="checkbox" name="confeccion" value="6000" /><span>Sumar confección</span></label>
-          <div class="quote-total">
-            <span class="quote-detail"></span>
-            <output class="quote-price" aria-live="polite"></output>
-          </div>
-        </form>
+      <div class="orbit-controls">
+        <button class="orbit-arrow orbit-prev" type="button" aria-label="Programa anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <div class="orbit-dots">
+          <button class="orbit-dot" type="button" aria-label="Ver Cotizador de telas"></button>
+          <button class="orbit-dot" type="button" aria-label="Ver CRM inmobiliario"></button>
+          <button class="orbit-dot" type="button" aria-label="Ver CRM ARTERIX"></button>
+          <button class="orbit-dot" type="button" aria-label="Ver Visor de lotes"></button>
+          <button class="orbit-dot" type="button" aria-label="Ver App de finanzas"></button>
+        </div>
+        <button class="orbit-arrow orbit-next" type="button" aria-label="Programa siguiente"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
       </div>
-
-      <div class="prog-panel" role="tabpanel" id="panel-prop" aria-labelledby="tab-prop" hidden>
-        <form class="finder">
-          <fieldset class="prog-field">
-            <legend>Tipo</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="tipo" value="" checked /><span>Todo</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="Casa" /><span>Casas</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="Departamento" /><span>Deptos</span></label>
-              <label class="chip"><input type="radio" name="tipo" value="Lote" /><span>Lotes</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="prog-field">
-            <legend>Zona</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="zona" value="" checked /><span>Todas</span></label>
-              <label class="chip"><input type="radio" name="zona" value="Escobar" /><span>Escobar</span></label>
-              <label class="chip"><input type="radio" name="zona" value="Maschwitz" /><span>Maschwitz</span></label>
-              <label class="chip"><input type="radio" name="zona" value="Garín" /><span>Garín</span></label>
-            </div>
-          </fieldset>
-        </form>
-        <p class="finder-count" aria-live="polite"></p>
-        <ul class="finder-list"></ul>
-      </div>
-
-      <div class="prog-panel" role="tabpanel" id="panel-idea" aria-labelledby="tab-idea" hidden>
-        <form class="idea">
-          <label for="idea-text">¿Qué tarea te gustaría que se haga sola?</label>
-          <textarea id="idea-text" rows="5" maxlength="500" placeholder="Por ejemplo: anoto los pedidos en un cuaderno y a fin de mes no me cierran los números."></textarea>
-          <button type="submit" class="btn-spark"><span class="spark" aria-hidden="true"><span class="spark-slide"><span class="spark-spin"></span></span></span><span class="spark-backdrop" aria-hidden="true"></span><span class="btn-label">Enviar por WhatsApp</span></button>
-          <p class="prog-hint">Se abre WhatsApp con tu mensaje ya escrito.</p>
-        </form>
-      </div>
+      <p class="orbit-count sr-only"><b>01</b> de 05</p>
+      <a href="https://wa.me/541134583302?text=Hola%2C%20quiero%20un%20programa%20a%20medida%20para%20mi%20negocio." target="_blank" rel="noopener" class="btn-spark"><span class="spark" aria-hidden="true"><span class="spark-slide"><span class="spark-spin"></span></span></span><span class="spark-backdrop" aria-hidden="true"></span><span class="btn-label">Contanos tu idea</span></a>
+      <p class="orbit-note">Pantallas de nuestros programas, con datos de ejemplo.</p>
     </div>
   </div>
 </section>
@@ -832,6 +809,6 @@
 <script src="java.script/main.js?v=6"></script>
 <script type="module" src="java.script/hover.js?v=1"></script>
 <script type="module" src="java.script/cube.js?v=2"></script>
-<script type="module" src="java.script/programs.js?v=1"></script>
+<script type="module" src="java.script/programs.js?v=2"></script>
 </body>
 </html>
