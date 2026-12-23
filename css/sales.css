@@ -23,9 +23,11 @@ a, button, summary, label,
    ============================================ */
 .services-grid--3 {
   grid-template-columns: repeat(3, 1fr);
-  gap: 0;
-  border-width: 1px 0 0 1px;
+  gap: 1px;
+  border: 0;
 }
+.services-grid--3 .service-card { border: 0; }
+.services-grid--3 .service-card:not(:hover) { box-shadow: 0 0 0 1px var(--border); }
 /* Número grande para beneficios, dentro del patrón service-card */
 .service-card .big-num {
   font-family: var(--font-display);
@@ -527,6 +529,7 @@ a, button, summary, label,
   overflow: hidden;
   cursor: pointer;
   box-shadow: 0 24px 64px -40px rgba(245, 245, 247, 0.08);
+  translate: calc(var(--sx, 0) * var(--rx) * (var(--open, 1) - 1)) calc(var(--sy, 0) * var(--ry) * (var(--open, 1) - 1));
   transform: translate(calc(var(--sx, 0) * var(--rx)), calc(var(--sy, 0) * var(--ry))) scale(var(--scale, 1));
 }
 .orbit.is-ready .orbit-card { transition: transform 0.75s var(--ease-orbit), border-color 0.4s var(--ease-orbit); }
