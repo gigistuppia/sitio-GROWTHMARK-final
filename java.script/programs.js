@@ -10,6 +10,7 @@ if (root) {
   const total = cards.length;
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   let active = 0;
+  let movedAt = 0;
   let auto = true;
   let inView = false;
 
@@ -17,6 +18,7 @@ if (root) {
 
   const goTo = index => {
     active = (index + total) % total;
+    movedAt = performance.now();
     cards.forEach((card, i) => {
       let offset = i - active;
       if (offset > total / 2) offset -= total;
@@ -59,10 +61,15 @@ if (root) {
   cards.forEach((card, i) => card.addEventListener('click', e => {
     if (dragged && e.detail) {
       dragged = false;
+      e.preventDefault();
       return;
     }
+    const settled = !e.detail || performance.now() - movedAt > 500;
+    if ((i === active && settled) || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
     pick(i);
   }));
+  stage.addEventListener('dragstart', e => e.preventDefault());
   dots.forEach((dot, i) => dot.addEventListener('click', () => pick(i)));
   root.querySelector('.orbit-prev').addEventListener('click', () => pick(active - 1));
   root.querySelector('.orbit-next').addEventListener('click', () => pick(active + 1));
@@ -77,5 +84,6 @@ if (root) {
   }, INTERVAL);
 
   goTo(0);
+  movedAt = 0;
   root.classList.add('is-ready');
 }
